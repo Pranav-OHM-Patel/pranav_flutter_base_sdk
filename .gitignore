@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# OS
+.DS_Store
+
+# Shelf rejects
+*.rej

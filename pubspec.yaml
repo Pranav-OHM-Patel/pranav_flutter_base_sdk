@@ -1,0 +1,17 @@
+name: pranav_flutter_base_sdk
+
+publish_to: none
+
+environment:
+  sdk: ^3.10.1
+
+workspace:
+  - packages/sdk_core
+  - packages/sdk_network
+  - packages/sdk_storage
+  - packages/sdk_storage_shared_preferences
+  - packages/sdk_auth
+  - packages/sdk_auth_storage
+
+dev_dependencies:
+  melos: ^8.2.2
